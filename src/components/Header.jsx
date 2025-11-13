@@ -6,7 +6,7 @@ export default function Header({ profile }) {
       <div className="max-w-4xl mx-auto px-6 py-3 flex items-center gap-4">
         <div className="flex items-center gap-3">
           <div className="avatar-circle">
-            <img src="/src/assets/232476133.jpg" alt="avatar" className="w-full h-full object-cover"/>
+            <img src="\src\assets\WhatsApp Image 2025-11-13 at 16.56.59.jpeg" alt="avatar" className="w-full h-full object-cover"/>
           </div>
           <div className="hidden sm:block">
             <h1 className="text-lg font-semibold">{profile.name}</h1>
